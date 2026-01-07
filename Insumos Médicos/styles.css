@@ -1,0 +1,406 @@
+/* ===================================
+   Variables de Color
+   =================================== */
+:root {
+    --primary-blue: #0066cc;
+    --primary-blue-dark: #004d99;
+    --primary-blue-light: #e6f2ff;
+    --success-green: #4caf50;
+    --success-green-light: #e8f5e9;
+    --dark-gray: #333333;
+    --light-gray: #f8f9fa;
+    --white: #ffffff;
+}
+
+/* ===================================
+   Estilos Generales
+   =================================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: var(--dark-gray);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* ===================================
+   Navbar
+   =================================== */
+.navbar {
+    padding: 1rem 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    transition: all 0.3s ease;
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+}
+
+.navbar-dark .navbar-nav .nav-link {
+    color: rgba(255, 255, 255, 0.9);
+    margin: 0 0.5rem;
+    transition: all 0.3s ease;
+    font-weight: 500;
+}
+
+.navbar-dark .navbar-nav .nav-link:hover {
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+.bg-primary {
+    background-color: var(--primary-blue) !important;
+}
+
+/* ===================================
+   Hero Section
+   =================================== */
+.hero-section {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-dark) 100%);
+    background-image: url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?w=1920');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding-top: 80px;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(135deg, rgba(0, 102, 204, 0.9) 0%, rgba(0, 77, 153, 0.85) 100%);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.hero-section h1 {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    animation: fadeInUp 1s ease;
+}
+
+.hero-section p {
+    font-size: 1.2rem;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+    animation: fadeInUp 1.2s ease;
+}
+
+.hero-section .btn {
+    padding: 0.8rem 2rem;
+    font-weight: 600;
+    border-radius: 50px;
+    transition: all 0.3s ease;
+    animation: fadeInUp 1.4s ease;
+}
+
+.hero-section .btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===================================
+   About Section
+   =================================== */
+#nosotros {
+    background-color: var(--white);
+}
+
+#nosotros img {
+    transition: transform 0.3s ease;
+}
+
+#nosotros img:hover {
+    transform: scale(1.05);
+}
+
+.icon-box {
+    width: 60px;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+}
+
+.bg-success-light {
+    background-color: var(--success-green-light);
+}
+
+/* ===================================
+   Products Section
+   =================================== */
+#productos {
+    background-color: var(--light-gray);
+}
+
+.category-card {
+    border-radius: 15px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.category-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15) !important;
+}
+
+.category-card img {
+    height: 250px;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.category-card:hover img {
+    transform: scale(1.1);
+}
+
+.category-icon {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+}
+
+.category-card .card-title {
+    color: var(--primary-blue);
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+.category-card ul li {
+    padding: 0.3rem 0;
+    font-size: 0.95rem;
+}
+
+.text-success {
+    color: var(--success-green) !important;
+}
+
+/* ===================================
+   Contact Section
+   =================================== */
+#contacto {
+    background-color: var(--white);
+}
+
+.contact-info {
+    margin-top: 2rem;
+}
+
+.icon-box-lg {
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    flex-shrink: 0;
+}
+
+.bg-primary-light {
+    background-color: var(--primary-blue-light);
+}
+
+.contact-info h5 {
+    color: var(--primary-blue);
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+}
+
+#contacto .card {
+    border-radius: 15px;
+}
+
+#contacto .form-control {
+    border-radius: 10px;
+    padding: 0.8rem 1rem;
+    border: 1px solid #dee2e6;
+    transition: all 0.3s ease;
+}
+
+#contacto .form-control:focus {
+    border-color: var(--primary-blue);
+    box-shadow: 0 0 0 0.2rem rgba(0, 102, 204, 0.15);
+}
+
+#contacto .btn-primary {
+    background-color: var(--primary-blue);
+    border: none;
+    border-radius: 10px;
+    padding: 0.8rem;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+#contacto .btn-primary:hover {
+    background-color: var(--primary-blue-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 102, 204, 0.3);
+}
+
+/* ===================================
+   Footer
+   =================================== */
+footer {
+    background-color: #1a1a1a;
+}
+
+footer h4, footer h5 {
+    color: var(--white);
+}
+
+footer p {
+    color: rgba(255, 255, 255, 0.8) !important;
+}
+
+footer .text-muted {
+    color: rgba(255, 255, 255, 0.7) !important;
+}
+
+footer a {
+    color: rgba(255, 255, 255, 0.8);
+    text-decoration: none;
+}
+
+footer .social-links a {
+    display: inline-block;
+    transition: all 0.3s ease;
+    color: var(--white);
+}
+
+footer .social-links a:hover {
+    transform: translateY(-5px);
+    color: var(--primary-blue) !important;
+}
+
+footer a:hover {
+    color: var(--white) !important;
+}
+
+/* ===================================
+   Utility Classes
+   =================================== */
+.btn-primary {
+    background-color: var(--primary-blue);
+    border-color: var(--primary-blue);
+}
+
+.btn-primary:hover {
+    background-color: var(--primary-blue-dark);
+    border-color: var(--primary-blue-dark);
+}
+
+.text-primary {
+    color: var(--primary-blue) !important;
+}
+
+.shadow-sm {
+    box-shadow: 0 0.125rem 0.625rem rgba(0, 0, 0, 0.08) !important;
+}
+
+/* ===================================
+   Responsive Design
+   =================================== */
+@media (max-width: 991px) {
+    .hero-section {
+        min-height: 80vh;
+        padding-top: 100px;
+    }
+    
+    .hero-section h1 {
+        font-size: 2.5rem;
+    }
+    
+    .navbar-collapse {
+        background-color: rgba(0, 102, 204, 0.95);
+        padding: 1rem;
+        margin-top: 1rem;
+        border-radius: 10px;
+    }
+}
+
+@media (max-width: 767px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-section p {
+        font-size: 1rem;
+    }
+    
+    .category-card img {
+        height: 200px;
+    }
+    
+    .display-5 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 575px) {
+    .hero-section .btn {
+        padding: 0.6rem 1.5rem;
+        font-size: 0.9rem;
+    }
+    
+    .icon-box {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .icon-box-lg {
+        width: 60px;
+        height: 60px;
+    }
+}
+
+/* ===================================
+   Animations
+   =================================== */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+.fade-in {
+    animation: fadeIn 1s ease-in;
+}
+
+/* ===================================
+   Scroll Behavior
+   =================================== */
+section {
+    scroll-margin-top: 70px;
+}
